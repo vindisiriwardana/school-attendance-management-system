@@ -1,0 +1,17 @@
+{
+  "name": "school-attendance-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "npx cap open android",
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "latest",
+    "@capacitor/core": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "latest",
+    "typescript": "^7.0.2"
+  }
+}

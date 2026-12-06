@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">School Attendance</string>
+    <string name="title_activity_main">School Attendance</string>
+    <string name="package_name">lk.vijayabahu.schoolattendance</string>
+    <string name="custom_url_scheme">lk.vijayabahu.schoolattendance</string>
+</resources>
